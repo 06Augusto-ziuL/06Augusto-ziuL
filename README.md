@@ -25,13 +25,13 @@
 **Principais**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,python,git" alt="Java, Spring, PostgreSQL, Redis, Python e Git">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,python,git" alt="Java, Spring, PostgreSQL, Redis, Python e Git">
 </p>
 
 **Complementares**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,fastapi" alt="JavaScript, HTML, CSS e FastAPI">
+  <img src="https://skillicons.dev/icons?i=js,html,css" alt="JavaScript, HTML, CSS e FastAPI">
 </p>
 
 ## 🚀 Projetos em destaque
