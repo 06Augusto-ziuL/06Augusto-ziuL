@@ -10,9 +10,9 @@
   <a href="mailto:luizaugustosouzacruz@outlook.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
----
-
 ## 🧑‍💻 Sobre mim
+
+Desenvolvedor em formação, com interesse em entender como as coisas funcionam por trás da tela. Os projetos vão de APIs e bancos de dados a um tutor por voz com IA local, sempre com a proposta de aprender na prática e evoluir a cada entrega.
 
 - 🎓 Graduando em Análise e Desenvolvimento de Sistemas no IFPB
 - ⚙️ Foco em backend: APIs, banco de dados e testes
