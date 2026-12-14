@@ -17,7 +17,6 @@
 - 🎓 Graduando em Análise e Desenvolvimento de Sistemas no IFPB
 - ⚙️ Foco em backend: APIs, banco de dados e testes
 - 🤖 Experiência com aplicação e fine-tuning de modelos de IA
-- 🎮 Interesse em jogos, robótica e sistemas embarcados
 - 🌎 Português nativo e inglês intermediário
 
 ## 🛠️ Tecnologias
