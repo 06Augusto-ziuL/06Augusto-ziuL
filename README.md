@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">Luiz Augusto 👋</h1>
 
-<!--
-**06Augusto-ziuL/06Augusto-ziuL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Backend Java · IA aplicada · Estudante de ADS no IFPB</b><br>
+  📍 Paraíba, Brasil · 🔎 Em busca de estágio
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/luiz-augusto-souza-cruz-9b0660285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:luizaugustosouzacruz@outlook.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 Sobre mim
+
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas no IFPB
+- ⚙️ Foco em backend: APIs, banco de dados e testes
+- 🤖 Experiência com aplicação e fine-tuning de modelos de IA
+- 🎮 Interesse em jogos, robótica e sistemas embarcados
+- 🌎 Português nativo e inglês intermediário
+
+## 🛠️ Tecnologias
+
+**Principais**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,python,git" alt="Java, Spring, PostgreSQL, Redis, Python e Git">
+</p>
+
+**Complementares**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css,fastapi" alt="JavaScript, HTML, CSS e FastAPI">
+</p>
+
+## 🚀 Projetos em destaque
+
+### ⚽ [Jardda League](https://github.com/Jardda-Development/Jardda_League)
+API REST sobre futebol, desenvolvida em dupla. Atuação no backend: cache, controle de concorrência e mais de 200 testes automatizados.
+`Java` `Spring Boot` `PostgreSQL` `Redis`
+
+### 🗣️ [Papoi](https://github.com/06Augusto-ziuL/voice-tutor-a11y)
+Tutor escolar por voz, com foco em acessibilidade, que roda offline em computadores modestos. Desenvolvido em trio, com atuação no modelo de linguagem, fine-tuning e avaliação.
+`Python` `FastAPI` `Ollama`
+
+### 🎵 [Jardda Player](https://github.com/Jardda-Development/Jardda_Player)
+Player de música com playlists e atalhos de teclado, feito na disciplina de Programação Orientada a Objetos.
+`Java` `JavaFX`
